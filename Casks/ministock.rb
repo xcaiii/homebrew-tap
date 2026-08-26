@@ -7,7 +7,7 @@ cask "ministock" do
   desc "Lightweight, native macOS menu bar stock tracker"
   homepage "https://github.com/xcaiii/miniStock"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "miniStock.app"
 
